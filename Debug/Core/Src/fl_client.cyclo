@@ -1,0 +1,9 @@
+../Core/Src/fl_client.c:28:13:on_proto_msg.part.0	10
+../Core/Src/fl_client.c:28:13:on_proto_msg	3
+../Core/Src/fl_client.c:85:6:FL_Client_Init	2
+../Core/Src/fl_client.c:100:6:FL_Client_Poll	2
+../Core/Src/fl_client.c:105:6:FL_Client_SetLearningRate	3
+../Core/Src/fl_client.c:111:6:FL_Client_SetDP	2
+../Core/Src/fl_client.c:117:6:FL_Client_SetModel	3
+../Core/Src/fl_client.c:125:6:FL_Client_GetModel	3
+../Core/Src/fl_client.c:176:6:FL_Client_OnWindowDone	17

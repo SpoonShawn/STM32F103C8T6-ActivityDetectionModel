@@ -1,0 +1,4 @@
+../Core/Src/fl_uart_rx.c:27:6:FL_UartRx_Init	2
+../Core/Src/fl_uart_rx.c:40:5:FL_UartRx_ReadByte	3
+../Core/Src/fl_uart_rx.c:48:10:FL_UartRx_DroppedBytes	1
+../Core/Src/fl_uart_rx.c:52:6:FL_UartRx_IRQHandler	9

@@ -1,0 +1,13 @@
+../Core/Src/tflm_inference.cpp:30:21:float relu(float)	2
+../Core/Src/tflm_inference.cpp:37:13:void softmax(float*, float*, int)	5
+../Core/Src/tflm_inference.cpp:67:13:void conv1d(const float*, float*, const float*, const float*, int, int, int, int, int)	7
+../Core/Src/tflm_inference.cpp:104:13:void global_average_pooling1d(const float*, float*, int, int)	3
+../Core/Src/tflm_inference.cpp:122:13:void dense(const float*, float*, const float*, const float*, int, int, bool)	4
+../Core/Src/tflm_inference.cpp:143:13:void normalize_input(float*, int)	3
+../Core/Src/tflm_inference.cpp:155:5:int TFLM_Init()	1
+../Core/Src/tflm_inference.cpp:179:5:int TFLM_RunInference(float*, TFLM_Result*)	5
+../Core/Src/tflm_inference.cpp:265:6:void TFLM_GetLastDense1(float*)	2
+../Core/Src/tflm_inference.cpp:270:6:void TFLM_GetOutputLayer(float*, float*)	3
+../Core/Src/tflm_inference.cpp:275:6:void TFLM_SetOutputLayer(const float*, const float*)	3
+../Core/Src/tflm_inference.cpp:283:13:const char* TFLM_GetActivityName(TFLM_Activity_Type)	2
+../Core/Src/tflm_inference.cpp:302:6:void TFLM_DeInit()	1

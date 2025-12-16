@@ -1,0 +1,4 @@
+../Core/Src/i2c_diagnosis.c:10:19:I2C_ForceReinit	3
+../Core/Src/i2c_diagnosis.c:45:19:I2C_BusReset	2
+../Core/Src/i2c_diagnosis.c:102:6:I2C_DetailedDiagnosis	18
+../Core/Src/i2c_diagnosis.c:236:6:I2C_TestWrite	16

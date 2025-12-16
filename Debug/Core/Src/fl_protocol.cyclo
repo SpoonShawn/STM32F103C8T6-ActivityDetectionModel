@@ -1,0 +1,4 @@
+../Core/Src/fl_protocol.c:14:10:FL_CRC16_CCITT	5
+../Core/Src/fl_protocol.c:35:19:FL_Proto_Send	15
+../Core/Src/fl_protocol.c:61:6:FL_Proto_Init	2
+../Core/Src/fl_protocol.c:80:6:FL_Proto_PollRx	29

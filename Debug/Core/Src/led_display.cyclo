@@ -1,0 +1,4 @@
+../Core/Src/led_display.c:41:6:LED_Display_Init	1
+../Core/Src/led_display.c:58:6:LED_Display_Update	2
+../Core/Src/led_display.c:74:6:LED_Display_SetPattern	1
+../Core/Src/led_display.c:85:6:LED_Display_Task	15

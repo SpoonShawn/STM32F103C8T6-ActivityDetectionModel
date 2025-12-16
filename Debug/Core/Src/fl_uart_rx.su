@@ -1,0 +1,4 @@
+../Core/Src/fl_uart_rx.c:27:6:FL_UartRx_Init	8	static
+../Core/Src/fl_uart_rx.c:40:5:FL_UartRx_ReadByte	4	static
+../Core/Src/fl_uart_rx.c:48:10:FL_UartRx_DroppedBytes	0	static
+../Core/Src/fl_uart_rx.c:52:6:FL_UartRx_IRQHandler	16	static

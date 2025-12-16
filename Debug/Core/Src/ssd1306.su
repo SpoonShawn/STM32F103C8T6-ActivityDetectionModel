@@ -1,0 +1,11 @@
+../Core/Src/ssd1306.c:78:6:SSD1306_Clear	8	static
+../Core/Src/ssd1306.c:85:6:SSD1306_UpdateScreen	192	dynamic,bounded
+../Core/Src/ssd1306.c:45:6:SSD1306_Init	40	static
+../Core/Src/ssd1306.c:96:6:SSD1306_DrawPixel	4	static
+../Core/Src/ssd1306.c:109:6:SSD1306_SetCursor	0	static
+../Core/Src/ssd1306.c:115:6:SSD1306_WriteChar	48	static
+../Core/Src/ssd1306.c:146:6:SSD1306_WriteString	32	static
+../Core/Src/ssd1306.c:159:6:SSD1306_DrawRectangle	32	static
+../Core/Src/ssd1306.c:174:6:SSD1306_FillRectangle	36	static
+../Core/Src/ssd1306.c:183:6:SSD1306_DrawProgressBar	40	static
+../Core/Src/ssd1306.c:197:6:SSD1306_DisplayActivity	88	static

@@ -1,0 +1,6 @@
+../Core/Src/differential_privacy.c:41:6:DP_Init	6
+../Core/Src/differential_privacy.c:52:6:DP_ResetAccountant	2
+../Core/Src/differential_privacy.c:58:7:DP_ComputeL2Norm	3
+../Core/Src/differential_privacy.c:67:6:DP_ClipL2	7
+../Core/Src/differential_privacy.c:78:6:DP_AddGaussianNoise	12
+../Core/Src/differential_privacy.c:88:6:DP_AccountStep	4
